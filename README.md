@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on exploring the possiblities of using AI in my workflows to maximize productivity and success.
+- 🌱 I’m currently learning how to use GitHub, create agents, and skills in claude using both Cowork, and Code
+- 👯 I’m looking to collaborate on how to build tools and workflows for marketers that anchor on market and customer research, and that can leverage ai to personalize messages based on what we know about a user. 
+- 🤔 I’m looking for help with a lot of things. 
+- 💬 Ask me about Product Marketing
+- 📫 How to reach me: secrets for now. 
+- ⚡ Fun fact: I have intra-areolar polythelia.
