@@ -21,4 +21,4 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with a lot of things. 
 - 💬 Ask me about Product Marketing
 - 📫 How to reach me: secrets for now. 
-- ⚡ Fun fact: I have intra-areolar polythelia.
+
